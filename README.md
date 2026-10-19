@@ -1,6 +1,12 @@
 # Gotham Flap
 
-Juego estilo Flappy Bird con tres héroes y cuatro ciudades. Es un solo archivo, `index.html`, sin dependencias ni proceso de compilación: ábrelo en el navegador y a jugar.
+Juego estilo Flappy Bird con tres héroes y cuatro ciudades. Todo el juego está en `index.html`, sin dependencias ni proceso de compilación.
+
+**Jugar:** https://klkmoraa.github.io/gotham-flap/
+
+Funciona en computadora y en el móvil (Safari en iPhone y Chrome en Android), en vertical y en horizontal. En el iPhone puedes usar *Compartir → Añadir a pantalla de inicio* para abrirlo a pantalla completa con su propio icono.
+
+![Menú de Gotham Flap](og.jpg)
 
 ## Cómo jugar
 
@@ -12,7 +18,7 @@ Juego estilo Flappy Bird con tres héroes y cuatro ciudades. Es un solo archivo,
 | Pausa | `P` o `Esc` | Botón de pausa |
 | Sonido | `M` | Botón de sonido |
 
-Cada torre que cruzas suma un punto. La barra de poder se carga al pasar torres; si cruzas justo por el centro del hueco («Perfecto») se carga más rápido.
+Cada torre que cruzas suma un punto. La barra de poder se carga al pasar torres; si cruzas justo por el centro del hueco («Perfecto») se carga más rápido, y los perfectos seguidos forman combo.
 
 ## Héroes
 
@@ -22,11 +28,13 @@ Cada torre que cruzas suma un punto. La barra de poder se carga al pasar torres;
 | **Flash** | El mundo va un 15 % más rápido y su silueta es la más delgada | **Fuerza de la velocidad**: corre solo por los huecos a toda velocidad y atraviesa lo que toque |
 | **Superman** | Flota más y empieza cada vuelo con un escudo | **Embestida de acero**: invulnerable durante unos segundos, destroza vigas y torres |
 
+Cada héroe tiene su propia animación: la capa planeadora de Batman con aleteo en dos tiempos, la carrera de Flash con estela eléctrica e imágenes residuales, y la capa de Superman simulada con física (cadena verlet empujada por el aire). Todos tienen contorno de tinta, luz de borde según la ciudad, parpadeo, *squash & stretch* al aletear y sombra sobre la azotea.
+
 ## Ciudades
 
-- **Gotham**: medianoche con lluvia, rayos, bati-señal, gárgolas y torres góticas.
+- **Gotham**: medianoche con lluvia que salpica las azoteas, rayos, bati-señal, gárgolas y torres góticas.
 - **Central City**: atardecer eléctrico, letreros de neón, brasas flotando y rayos dorados.
-- **Metrópolis**: mediodía soleado, rascacielos de cristal, grúas, dirigible y bandadas de pájaros.
+- **Metrópolis**: mediodía soleado, rascacielos de cristal, grúas, dirigible, paneles solares y bandadas de pájaros.
 - **Fortaleza ártica**: aurora boreal, estrellas, montañas nevadas, cristales de hielo y nieve.
 
 En modo **Recorrido** el vuelo empieza en la ciudad del héroe y cambia de ciudad cada 10 torres con un fundido. También puedes fijar una ciudad desde el menú.
@@ -40,11 +48,14 @@ En modo **Recorrido** el vuelo empieza en la ciudad del héroe y cambia de ciuda
 | Mini | El héroe se encoge durante 8 s |
 | Poder lleno | Llena la barra del poder especial |
 
+Los power-ups se acercan solos al héroe cuando pasa cerca.
+
 ## Detalles técnicos
 
-- Canvas 2D con física a paso fijo (240 Hz) y paralaje en varias capas.
-- Fondos generados por código y cacheados por ciudad.
-- Sonido sintetizado con Web Audio (no hay archivos de audio).
+- Canvas 2D con física a paso fijo (240 Hz), cámara con paralaje vertical y momentos de cámara lenta al activar un poder o al chocar.
+- Fondos generados por código y cacheados por ciudad (con liberación de memoria pensada para Safari).
+- Sonido sintetizado con Web Audio, sin archivos de audio; se desbloquea con el primer toque en iOS.
+- Táctil sin zoom ni desplazamiento accidental, zonas seguras del notch y de la barra de inicio, y diseño propio para móviles en horizontal.
 - El récord de cada héroe, el héroe elegido y el ajuste de sonido se guardan en `localStorage`.
 - Respeta `prefers-reduced-motion`: sin destellos, sin sacudidas de cámara y con menos partículas.
 

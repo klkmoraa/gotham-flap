@@ -1,12 +1,12 @@
 # Gotham Flap
 
-Juego estilo Flappy Bird con tres héroes y cuatro ciudades. Todo el juego está en `index.html`, sin dependencias ni proceso de compilación.
+Juego estilo Flappy Bird con nueve héroes y cuatro ciudades. Todo el juego está en `index.html`, sin dependencias ni proceso de compilación.
 
 **Jugar:** https://klkmoraa.github.io/gotham-flap/
 
 Funciona en computadora y en el móvil (Safari en iPhone y Chrome en Android), en vertical y en horizontal. En el iPhone puedes usar *Compartir → Añadir a pantalla de inicio* para abrirlo a pantalla completa con su propio icono.
 
-![Menú de Gotham Flap](og.jpg)
+![Menú original de Gotham Flap](og.jpg)
 
 ## Cómo jugar
 
@@ -14,7 +14,7 @@ Funciona en computadora y en el móvil (Safari en iPhone y Chrome en Android), e
 | --- | --- | --- |
 | Aletear | `Espacio`, `↑` o `W` | Tocar o hacer clic en la pantalla |
 | Poder especial (cuando la barra está llena) | `E`, `Shift` o `Q` | Botón inferior del poder |
-| Cambiar de héroe en el menú | `←` `→` o `1` `2` `3` | Tarjetas del menú |
+| Cambiar de héroe en el menú | `←` `→` o `1` a `9` | Tarjetas del menú |
 | Pausa | `P` o `Esc` | Botón de pausa |
 | Sonido | `M` | Botón de sonido |
 
@@ -27,6 +27,12 @@ Cada torre que cruzas suma un punto. La barra de poder se carga al pasar torres;
 | **Batman** | Cae más despacio y carga el poder cada 6 torres | **Visión detective**: frena el tiempo, resalta los obstáculos y marca la ruta segura |
 | **Flash** | El mundo va un 15 % más rápido y su silueta es la más delgada | **Fuerza de la velocidad**: corre solo por los huecos a toda velocidad y atraviesa lo que toque |
 | **Superman** | Flota más y empieza cada vuelo con un escudo | **Embestida de acero**: invulnerable durante unos segundos, destroza vigas y torres |
+| **Wonder Woman** | Buen control en vuelo | **Lazo de la verdad**: alinea los tres próximos huecos a tu altura |
+| **Aquaman** | Vuelo más lento y flotante | **Marea atlante**: cubre las torres inferiores y te impulsa al rozar el suelo |
+| **Linterna Verde** | Impulso fuerte | **Constructo esmeralda**: dos barreras absorben choques o caídas |
+| **Detective Marciano** | Vuelo ligero | **Intangibilidad**: atraviesa torres y vigas, pero no el suelo |
+| **Cyborg** | Caída rápida | **Pulso magnético**: atrae objetos de las próximas tres torres |
+| **Canario Negro** | Vuelo veloz | **Grito del Canario**: derriba los dos próximos obstáculos |
 
 Cada héroe tiene su propia animación: la capa planeadora de Batman con aleteo en dos tiempos, la carrera de Flash con estela eléctrica e imágenes residuales, y la capa de Superman simulada con física (cadena verlet empujada por el aire). Todos tienen contorno de tinta, luz de borde según la ciudad, parpadeo, *squash & stretch* al aletear y sombra sobre la azotea.
 
@@ -61,4 +67,4 @@ Los power-ups se acercan solos al héroe cuando pasa cerca.
 
 ---
 
-Proyecto de fans sin fines comerciales. Batman, Flash, Superman y sus ciudades son marcas de DC Comics; este repositorio no está afiliado a DC.
+Proyecto de fans sin fines comerciales. Los personajes y sus ciudades pertenecen a DC Comics; este repositorio no está afiliado a DC.

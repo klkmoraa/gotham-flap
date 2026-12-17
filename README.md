@@ -6,8 +6,6 @@ Juego estilo Flappy Bird con nueve héroes y cuatro ciudades. Todo el juego est�
 
 Funciona en computadora y en el móvil (Safari en iPhone y Chrome en Android), en vertical y en horizontal. En el iPhone puedes usar *Compartir → Añadir a pantalla de inicio* para abrirlo a pantalla completa con su propio icono.
 
-![Menú original de Gotham Flap](og.jpg)
-
 ## Cómo jugar
 
 | Acción | Teclado | Táctil / ratón |
@@ -18,20 +16,24 @@ Funciona en computadora y en el móvil (Safari en iPhone y Chrome en Android), e
 | Pausa | `P` o `Esc` | Botón de pausa |
 | Sonido | `M` | Botón de sonido |
 
-Cada torre que cruzas suma un punto. La barra de poder se carga al pasar torres; si cruzas justo por el centro del hueco («Perfecto») se carga más rápido, y los perfectos seguidos forman combo.
+Cada torre que cruzas suma un punto. Apunta al diamante dorado en el centro para un **Perfecto** y carga más rápido. El primer poder llega con tres pasos normales o dos perfectos; a partir de ahí se carga al ritmo de cada héroe.
+
+**Volver a volar** conserva el patrón de la ruta para que puedas practicarlo. Vuelve al menú para iniciar una ruta nueva. Las aperturas se van estrechando y la velocidad sube conforme avanzas.
 
 ## Héroes
 
+El selector tiene una vista previa de cada héroe, nueve tarjetas y un indicador de récord. Al girar el dispositivo durante el vuelo, la partida se pausa para que puedas retomar el control.
+
 | Héroe | Rasgo | Poder especial |
 | --- | --- | --- |
-| **Batman** | Cae más despacio y carga el poder cada 6 torres | **Visión detective**: frena el tiempo, resalta los obstáculos y marca la ruta segura |
-| **Flash** | El mundo va un 15 % más rápido y su silueta es la más delgada | **Fuerza de la velocidad**: corre solo por los huecos a toda velocidad y atraviesa lo que toque |
+| **Batman** | Cae más despacio y carga el poder cada 6 torres | **Visión detective**: frena el tiempo y muestra el arco del próximo salto |
+| **Flash** | El mundo va un 15 % más rápido y su silueta es la más delgada | **Fuerza de la velocidad**: cruza cuatro huecos a toda velocidad sin romperlos |
 | **Superman** | Flota más y empieza cada vuelo con un escudo | **Embestida de acero**: invulnerable durante unos segundos, destroza vigas y torres |
 | **Wonder Woman** | Buen control en vuelo | **Lazo de la verdad**: alinea los tres próximos huecos a tu altura |
 | **Aquaman** | Vuelo más lento y flotante | **Marea atlante**: cubre las torres inferiores y te impulsa al rozar el suelo |
 | **Linterna Verde** | Impulso fuerte | **Constructo esmeralda**: dos barreras absorben choques o caídas |
-| **Detective Marciano** | Vuelo ligero | **Intangibilidad**: atraviesa torres y vigas, pero no el suelo |
-| **Cyborg** | Caída rápida | **Pulso magnético**: atrae objetos de las próximas tres torres |
+| **Detective Marciano** | Vuelo ligero | **Intangibilidad**: recarga al atravesar paredes sólidas, pero no evita el suelo |
+| **Cyborg** | Caída rápida | **Pulso magnético**: atrae una mejora ×2, un escudo y un Mini |
 | **Canario Negro** | Vuelo veloz | **Grito del Canario**: derriba los dos próximos obstáculos |
 
 Cada héroe tiene su propia animación: la capa planeadora de Batman con aleteo en dos tiempos, la carrera de Flash con estela eléctrica e imágenes residuales, y la capa de Superman simulada con física (cadena verlet empujada por el aire). Todos tienen contorno de tinta, luz de borde según la ciudad, parpadeo, *squash & stretch* al aletear y sombra sobre la azotea.
